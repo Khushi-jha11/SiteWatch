@@ -339,3 +339,8 @@ timestamp,site,url,status,load_time_ms,title,elements_found,elements_total,links
 "2026-11-28T15:17:14Z","Python.org","https://www.python.org","FAIL",808,"Wikipedia",0,0,1,0,"Title mismatch: expected text 'Python'","screenshots/python-org_page_20261128-151716.png"
 "2026-11-28T15:17:15Z","SauceDemo","https://www.saucedemo.com","PASS",271,"Swag Labs",0,0,0,0,"",""
 "2026-11-28T15:17:14Z","Wikipedia","https://www.wikipedia.org","PASS",808,"Wikipedia",0,0,1,0,"",""
+"2026-11-29T15:19:32Z","Example","https://example.com","FAIL",387,"Welcome to Python.org",0,0,1,0,"Title mismatch: expected text 'Example Domain'","screenshots/example_page_20261129-151934.png"
+"2026-11-29T15:19:36Z","GitHub","https://github.com","PASS",2256,"GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",0,0,60,2,"Broken links: 500 https://github.com/customer-stories, 502 https://github.com/lefttosolve2/open-math-agents",""
+"2026-11-29T15:19:32Z","Python.org","https://www.python.org","PASS",387,"Welcome to Python.org",0,0,60,0,"",""
+"2026-11-29T15:19:36Z","SauceDemo","https://www.saucedemo.com","PASS",486,"Swag Labs",0,0,0,0,"",""
+"2026-11-29T15:19:32Z","Wikipedia","https://www.wikipedia.org","FAIL",387,"Welcome to Python.org",0,0,1,0,"Title mismatch: expected text 'Wikipedia'","screenshots/wikipedia_page_20261129-151934.png"
