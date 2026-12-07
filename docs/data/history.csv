@@ -374,3 +374,8 @@ timestamp,site,url,status,load_time_ms,title,elements_found,elements_total,links
 "2026-12-06T15:26:50Z","Python.org","https://www.python.org","PASS",929,"Welcome to Python.org",3,3,60,0,"",""
 "2026-12-06T15:26:52Z","SauceDemo","https://www.saucedemo.com","PASS",453,"Swag Labs",3,3,0,0,"",""
 "2026-12-06T15:26:50Z","Wikipedia","https://www.wikipedia.org","PASS",1369,"Wikipedia",2,2,60,0,"",""
+"2026-12-07T18:52:26Z","Example","https://example.com","FAIL",213,"Example Domain",0,2,60,0,"Missing element: h1 | Missing element: p a","screenshots/example_elements_20261207-185252.png"
+"2026-12-07T18:52:28Z","GitHub","https://github.com","PASS",1779,"GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",2,2,60,0,"",""
+"2026-12-07T18:52:26Z","Python.org","https://www.python.org","PASS",726,"Welcome to Python.org",3,3,60,0,"",""
+"2026-12-07T18:52:28Z","SauceDemo","https://www.saucedemo.com","PASS",332,"Swag Labs",3,3,0,0,"",""
+"2026-12-07T18:52:26Z","Wikipedia","https://www.wikipedia.org","PASS",825,"Wikipedia",2,2,60,0,"",""
