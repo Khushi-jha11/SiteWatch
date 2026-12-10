@@ -389,3 +389,8 @@ timestamp,site,url,status,load_time_ms,title,elements_found,elements_total,links
 "2026-12-09T20:18:36Z","Python.org","https://www.python.org","FAIL",119,"Example Domain",0,0,60,0,"Title mismatch: expected text 'Python'","screenshots/python-org_page_20261209-201837.png"
 "2026-12-09T20:18:38Z","SauceDemo","https://www.saucedemo.com","PASS",391,"Swag Labs",0,0,0,0,"",""
 "2026-12-09T20:18:36Z","Wikipedia","https://www.wikipedia.org","FAIL",119,"Example Domain",0,0,60,0,"Title mismatch: expected text 'Wikipedia'","screenshots/wikipedia_page_20261209-201837.png"
+"2026-12-10T22:13:46Z","Example","https://example.com","PASS",232,"Example Domain",0,0,60,0,"",""
+"2026-12-10T22:13:48Z","GitHub","https://github.com","PASS",1219,"GitHub · Change is constant. GitHub keeps you ahead. · GitHub · GitHub",0,0,60,0,"",""
+"2026-12-10T22:13:46Z","Python.org","https://www.python.org","FAIL",371,"Wikipedia",0,0,60,0,"Title mismatch: expected text 'Python'","screenshots/python-org_page_20261210-221348.png"
+"2026-12-10T22:13:47Z","SauceDemo","https://www.saucedemo.com","PASS",270,"Swag Labs",0,0,0,0,"",""
+"2026-12-10T22:13:46Z","Wikipedia","https://www.wikipedia.org","PASS",371,"Wikipedia",0,0,60,0,"",""
